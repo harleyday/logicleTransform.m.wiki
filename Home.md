@@ -10,6 +10,6 @@ I have developed this implementation in order to avoid the complication of using
 This implementation may seem a little clunky as it was designed for C, not MATLAB. For certain parameter values, the transformation also produces small discontinuities, which should be remedied.
 
 #Future work
-*Debug to eradicate discontinuities from the transformation. Values of T = 10000, W = 1, M = 3.5272, A = 0.4 offer reasonable transformation of datasets I work with. However, setting M=5 yields discontinuities.
-*Update the search algorithms within this code, making use of MATLAB's built-in algorithms for simplicity. The binary search algorithm is not very well written here.
-*Implement axes labelling. I have not yet "translated" this C code from the article described above. Currently, data is displayed on axes with limits [0 1].
+* Debug to eradicate discontinuities from the transformation. Values of T = 10000, W = 1, M = 3.5272, A = 0.4 offer reasonable transformation of datasets I work with. However, setting M=5 yields discontinuities.
+* Update the search algorithms within this code, making use of MATLAB's built-in algorithms for simplicity. The binary search algorithm is not very well written here.
+* Implement axes labelling. I have not yet "translated" this C code from the article described above. Currently, data is displayed on axes with limits [0 1].
