@@ -1,5 +1,5 @@
 ## C/C++ and Java
-There is already in existence C/C++ and Java code by Wayne A. Moore and
+There is already C/C++ and Java code by Wayne A. Moore and
 David R. Parks, which was released under the Revised Berkeley Software Distribution open source license for free use in cytometry software. The C/C++ and Java implementations may be found in the supporting information of "Update for the logicle data scale including operational code implementations" [doi:  10.1002/cyto.a.22030](http://onlinelibrary.wiley.com/doi/10.1002/cyto.a.22030/abstract).
 
 ## R
